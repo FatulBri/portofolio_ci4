@@ -5,7 +5,7 @@
 !/writable/uploads/.gitkeep
 
 # Composer
-/vendor/
+# /vendor/ - Diperlukan untuk dompdf (PDF generation)
 
 # Environment
 .env
