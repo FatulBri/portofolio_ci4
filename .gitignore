@@ -1,0 +1,58 @@
+# CodeIgniter 4
+/writable/*
+!/writable/.gitkeep
+!/writable/index.html
+!/writable/uploads/.gitkeep
+
+# Composer
+/vendor/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+/build/
+/phpunit.xml
+!.phpunit.xml.dist
+
+# Node
+node_modules/
+npm-debug.log
+
+# Logs
+*.log
+
+# Cache
+writable/cache/*
+!writable/cache/.gitkeep
+writable/debugbar/*
+!writable/debugbar/.gitkeep
+writable/logs/*
+!writable/logs/.gitkeep
+writable/session/*
+!writable/session/.gitkeep
+
+# Uploads (keep structure but not files)
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/*/.gitkeep
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
